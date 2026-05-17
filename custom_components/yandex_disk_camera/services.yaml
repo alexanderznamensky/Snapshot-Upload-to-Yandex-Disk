@@ -1,0 +1,23 @@
+upload_snapshot:
+  name: Upload camera snapshot to Yandex Disk
+  description: Takes a snapshot from a Home Assistant camera entity and uploads it to Yandex Disk.
+  fields:
+    camera_entity:
+      name: Camera entity
+      description: Camera entity_id. If omitted, the camera from the integration settings is used.
+      required: false
+      selector:
+        entity:
+          domain: camera
+    path:
+      name: Yandex Disk folder
+      description: Folder on Yandex Disk, for example /Camera3.
+      required: false
+      selector:
+        text:
+    filename:
+      name: Filename
+      description: File name on Yandex Disk, for example camera3.jpg.
+      required: false
+      selector:
+        text:

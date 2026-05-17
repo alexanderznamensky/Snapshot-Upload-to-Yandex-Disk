@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yandex Disk Camera Upload",
+        "description": "Настройка загрузки снимка камеры Home Assistant на Яндекс.Диск.",
+        "data": {
+          "token": "OAuth-токен Яндекс.Диска",
+          "camera_entity": "Сущность камеры Home Assistant",
+          "disk_path": "Папка на Яндекс.Диске",
+          "filename": "Имя файла",
+          "auto_upload_interval": "Автоматическая загрузка, сек. (0 = выключено)"
+        }
+      }
+    },
+    "error": {
+      "invalid_token": "Токен Яндекс.Диска не прошёл проверку."
+    },
+    "abort": {
+      "already_configured": "Такая камера и папка уже настроены."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Параметры Yandex Disk Camera Upload",
+        "data": {
+          "token": "OAuth-токен Яндекс.Диска",
+          "camera_entity": "Сущность камеры Home Assistant",
+          "disk_path": "Папка на Яндекс.Диске",
+          "filename": "Имя файла",
+          "auto_upload_interval": "Автоматическая загрузка, сек. (0 = выключено)"
+        }
+      }
+    },
+    "error": {
+      "invalid_token": "Токен Яндекс.Диска не прошёл проверку."
+    }
+  }
+}

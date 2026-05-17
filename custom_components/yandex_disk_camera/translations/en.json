@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yandex Disk Camera Upload",
+        "description": "Upload a Home Assistant camera snapshot to Yandex Disk.",
+        "data": {
+          "token": "Yandex Disk OAuth token",
+          "camera_entity": "Home Assistant camera entity",
+          "disk_path": "Yandex Disk folder",
+          "filename": "Filename",
+          "auto_upload_interval": "Automatic upload interval, seconds (0 = disabled)"
+        }
+      }
+    },
+    "error": {
+      "invalid_token": "Yandex Disk token validation failed."
+    },
+    "abort": {
+      "already_configured": "This camera and folder are already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Yandex Disk Camera Upload options",
+        "data": {
+          "token": "Yandex Disk OAuth token",
+          "camera_entity": "Home Assistant camera entity",
+          "disk_path": "Yandex Disk folder",
+          "filename": "Filename",
+          "auto_upload_interval": "Automatic upload interval, seconds (0 = disabled)"
+        }
+      }
+    },
+    "error": {
+      "invalid_token": "Yandex Disk token validation failed."
+    }
+  }
+}
