@@ -8,8 +8,8 @@
   "dependencies": [
     "camera"
   ],
-  "documentation": "https://github.com/alexanderznamensky/yandex_disk_camera",
-  "issue_tracker": "https://github.com/alexanderznamensky/yandex_disk_camera/issues",
+  "documentation": "https://github.com/alexanderznamensky/Snapshot-Upload-to-Yandex-Disk",
+  "issue_tracker": "https://github.com/alexanderznamensky/Snapshot-Upload-to-Yandex-Disk/issues",
   "iot_class": "cloud_push",
   "requirements": [],
   "version": "0.1.9"
